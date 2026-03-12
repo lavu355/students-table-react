@@ -1,0 +1,12 @@
+import React from "react";
+
+function App() {
+  return (
+    <div>
+      <h2>Students Table</h2>
+      <p>This is the students table project.</p>
+    </div>
+  );
+}
+
+export default App;
